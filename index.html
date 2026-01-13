@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta
+      name="format-detection"
+      content="telephone=no, date=no, address=no, email=no"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flashcard-app</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="left-side">
+        <img src="logo-large.svg" alt="" />
+      </div>
+      <div class="right-side">
+        <button
+          style="
+            background: yellow;
+            color: black;
+            border-radius: 20px;
+            border: 1px black solid;
+            padding: 5px 10px;
+          "
+        >
+          Study Mode
+        </button>
+        <button style="background: none; color: black;background: none;border: none;">All Cards</button>
+      </div>
+    </header>
+    <section>
+      <div class="sc-left-side">
+        <div class="header-sc-left-side">
+          <div style="display: flex;align-items: center;gap: 30px;">
+            <button
+              style="
+                background: none;
+                padding:5px 10px;
+                border: 1px black solid;
+                display: flex;
+                gap: 5px;
+                align-items: center;
+                border-radius: 25px;
+              "
+            >
+              All Categories
+              <img src="icon-chevron-down.svg" alt="" />
+            </button>
+            <div style="display: flex; align-items: center; gap: 5px">
+              <div
+                style="width: 15px; height: 15px; border: 2px solid black"
+              ></div>
+              Hide Mastered
+            </div>
+          </div>
+          <div>
+            <button
+              style="
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                padding: 7px 10px;
+                border: 1px solid black;
+                border-radius: 15px;
+                background: none;
+              "
+            >
+              <img src="icon-shuffle.svg" alt="" />
+              Shuffle
+            </button>
+          </div>
+        </div>
+        <div class="center-sc-left-side">
+          <button
+            style="
+              background: white;
+              padding: 5px 10px ;
+              border: 1px black solid;
+              border-radius: 20px;
+              color: black;
+            "
+          >
+            Web Development
+          </button>
+          <div style="color: black; width: 100%; text-align: center">
+            <h1>What does HTML stand for?</h1>
+            <p>Click to reveal answer</p>
+          </div>
+          <div style="display: flex; align-items: center; gap: 5px">
+            <div
+              style="
+                border: 1px solid black;
+                border-radius: 10px;
+                height: 5px;
+                width: 50px;
+                background: white;
+              "
+            ></div>
+            <p style="margin: 0;" >0/5</p>
+          </div>
+        </div>
+        <div class="buttons">
+          <button
+            style="
+              background: yellow;
+              padding: 8px 20px;
+              border-radius: 20px;
+              border: 1px solid black;
+              display: flex;
+              gap: 5px;
+              align-items: center;
+              color: black;
+            "
+          >
+            <img src="icon-check.svg" alt="" />
+            I Know This
+          </button>
+          <button
+            style="
+              background: none;
+              padding: 8px 20px;
+              border-radius: 20px;
+              border: 1px solid black;
+              display: flex;
+              gap: 5px;
+              align-items: center;
+              color: black;
+            "
+          >
+            <img src="icon-reset.svg" alt="" />
+            Reset Progress
+          </button>
+        </div>
+        <footer>
+          <button
+            style="
+              background: none;
+              padding: 8px 15px;
+              border-radius: 20px;
+              border: 1px solid black;
+              display: flex;
+              gap: 5px;
+              justify-content: center;
+              align-items: center;
+              color: black;
+            "
+          >
+            <img src="icon-chevron-left.svg" alt="" />
+            Previous
+          </button>
+          <p>Card 1 of 40</p>
+
+          <button
+            style="
+              background: none;
+              padding: 8px 15px;
+              border-radius: 20px;
+              border: 1px solid black;
+              display: flex;
+              gap: 5px;
+              align-items: center;
+              color: black;
+            "
+          >
+            Next
+            <img src="icon-chevron-right.svg" alt="" />
+          </button>
+        </footer>
+      </div>
+      <div class="sc-right-side">
+        <h2>Study Statistics</h2>
+        <div style="display: flex;justify-content: space-between;align-items: center;border: 1px black solid;border-radius: 10px;overflow: hidden;">
+          <div style="display: flex;flex-direction: column;align-items: start;padding: 20px;">
+            <p style="font-size: 20px;margin: 0;" >Total Cards</p>
+            <h1 style="margin: 0;">40</h1>
+          </div>
+          <div style="height: 100%;width: 100px;display: flex;align-items: center;justify-content: center;background: rgb(59, 59, 188);">
+            <img src="icon-stats-total.svg" alt="">
+          </div>
+        </div>
+        <div style="display: flex;justify-content: space-between;align-items: center;border: 1px black solid;border-radius: 10px;overflow: hidden;">
+          <div style="display: flex;flex-direction: column;align-items: start;padding: 20px;">
+            <p style="font-size: 20px;margin: 0;" >Mastered</p>
+            <h1 style="margin: 0;">11</h1>
+          </div>
+          <div style="height: 100%;width: 100px;display: flex;align-items: center;justify-content: center;background: aquamarine;">
+            <img src="icon-stats-mastered.svg" alt="">
+          </div>
+        </div>
+        <div style="display: flex;justify-content: space-between;align-items: center;border: 1px black solid;border-radius: 10px;overflow: hidden;">
+          <div style="display: flex;flex-direction: column;align-items: start;padding: 20px;">
+            <p style="font-size: 20px;margin: 0;" >In Progress</p>
+            <h1 style="margin: 0;">21</h1>
+          </div>
+          <div style="height: 100%;width: 100px;display: flex;align-items: center;justify-content: center;background: rgb(198, 89, 107);">
+            <img src="icon-stats-in-progress.svg" alt="">
+          </div>
+        </div>
+        <div style="display: flex;justify-content: space-between;align-items: center;border: 1px black solid;border-radius: 10px;overflow: hidden;">
+          <div style="display: flex;flex-direction: column;align-items: start;padding: 20px;">
+            <p style="font-size: 20px;margin: 0;" >Not Started</p>
+            <h1 style="margin: 0;">8</h1>
+          </div>
+          <div style="height: 100%;width: 100px;display: flex;align-items: center;justify-content: center;background: pink;">
+            <img src="icon-stats-not-started.svg" alt="">
+          </div>
+        </div>
+        
+      </div>
+    </section>
+  </body>
+</html>
